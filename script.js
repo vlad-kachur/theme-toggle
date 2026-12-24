@@ -2,10 +2,10 @@ const button = document.getElementById('theme-toggle');
 const themeName = document.getElementById('theme-name');
 
 button.addEventListener('click', () => {
-    // Добавляем класс, если его нет, и убираем, если он есть
+    // Додаємо клас, якщо його немає, і прибираємо, якщо він є
     const isDark = document.body.classList.toggle('dark');
 
-    // Надпись на кнопке говорит, что произойдёт при следующем нажатии
-    button.textContent = isDark ? 'Включить светлую тему' : 'Включить тёмную тему';
-    themeName.textContent = isDark ? 'тёмная' : 'светлая';
+    // Напис на кнопці показує, що станеться при наступному натисканні
+    button.textContent = isDark ? 'Увімкнути світлу тему' : 'Увімкнути темну тему';
+    themeName.textContent = isDark ? 'темна' : 'світла';
 });
